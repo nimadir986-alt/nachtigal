@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-burgundy: #6B0F1A;
+  --color-burgundy-dark: #4A0911;
+  --color-burgundy-light: #8A1826;
+  --color-gold: #C5A059;
+  --color-gold-light: #DFC183;
+  --color-gold-dark: #9E7B38;
+  --color-ivory: #FAF9F6;
+  --color-charcoal: #161618;
+
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAF9F6;
+  color: #161618;
+  font-family: var(--font-sans);
+}
+
+.brand-serif {
+  font-family: var(--font-serif);
+}
+
+.burgundy-gradient {
+  background: linear-gradient(135deg, #4A0911 0%, #6B0F1A 55%, #821422 100%);
+}
+
+.card-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 35px -15px rgba(107, 15, 26, 0.14);
+  border-color: #C5A059;
+}

@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NACHTIGAL X.T | Financial Group — BHMS, US GAAP & IFRS Accounting</title>
+  <meta name="description" content="Nachtigal Financial Group — O'zbekiston (BHMS/1C) va AQSH logistika (US GAAP/QuickBooks) kompaniyalari uchun professional buxgalteriya autsorsingi va moliyaviy tahlil." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            burgundy: {
+              DEFAULT: '#6B0F1A',
+              dark: '#4A0911',
+              light: '#8A1826',
+            },
+            gold: {
+              DEFAULT: '#C5A059',
+              light: '#DFC183',
+              dark: '#9E7B38',
+            },
+            ivory: '#FAF9F6',
+            charcoal: '#161618',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #161618;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .brand-serif {
+      font-family: 'Cormorant Garamond', serif;
+    }
+    .burgundy-gradient {
+      background: linear-gradient(135deg, #4A0911 0%, #6B0F1A 55%, #821422 100%);
+    }
+    .gold-border {
+      border-color: rgba(197, 160, 89, 0.35);
+    }
+    .card-hover {
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 35px -15px rgba(107, 15, 26, 0.14);
+      border-color: #C5A059;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-burgundy selection:text-gold-light">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-40 bg-ivory/90 backdrop-blur-md border-b border-stone-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-3.5 group">
+        <div class="w-11 h-11 rounded-full burgundy-gradient border border-gold/60 flex flex-col items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          <span class="brand-serif text-gold text-base font-bold tracking-wider leading-none">N</span>
+          <span class="text-[7px] text-gold-light tracking-[0.2em] uppercase mt-0.5">X.T</span>
+        </div>
+        <div>
+          <div class="brand-serif text-xl sm:text-2xl font-bold tracking-wide text-burgundy leading-none">NACHTIGAL</div>
+          <div class="text-[10px] tracking-[0.25em] text-stone-500 uppercase font-medium mt-1">X.T Financial Group</div>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-700">
+        <a href="#services" class="hover:text-burgundy transition-colors" data-i18n="nav_services">Xizmatlar</a>
+        <a href="#standards" class="hover:text-burgundy transition-colors" data-i18n="nav_standards">Standartlar</a>
+        <a href="#knowledge" class="hover:text-burgundy transition-colors" data-i18n="nav_knowledge">FA Bilimlar bazasi</a>
+        <a href="#contact" class="hover:text-burgundy transition-colors" data-i18n="nav_contact">Aloqa</a>
+      </nav>
+
+      <!-- Actions: Lang Toggle + CTA -->
+      <div class="flex items-center gap-3">
+        <button id="langToggle" onclick="toggleLanguage()" class="px-3 py-1.5 rounded-full border border-stone-300 text-xs font-semibold text-stone-700 hover:border-burgundy hover:text-burgundy transition-colors">
+          EN / UZ
+        </button>
+        <a href="#contact" class="hidden sm:inline-flex items-center px-5 py-2.5 rounded-full burgundy-gradient text-gold-light text-xs font-semibold tracking-wide uppercase hover:opacity-95 transition-opacity shadow-sm" data-i18n="nav_cta">
+          Konsultatsiya
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative overflow-hidden burgundy-gradient text-ivory py-20 sm:py-28">
+    <!-- Subtle decorative pattern -->
+    <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#C5A059 1px, transparent 1px); background-size: 28px 28px;"></div>
+    
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-gold/40 text-gold-light text-xs font-medium tracking-wider uppercase">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+          <span data-i18n="hero_badge">BHMS • US GAAP • IFRS Outsourcing</span>
+        </div>
+
+        <h1 class="brand-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] text-white" data-i18n="hero_title">
+          Milliy va Xalqaro standartlar asosida <span class="text-gold italic">aniq moliyaviy boshqaruv</span>
+        </h1>
+
+        <p class="text-stone-200/90 text-base sm:text-lg leading-relaxed max-w-2xl" data-i18n="hero_subtitle">
+          O‘zbekiston bizneslari uchun 1C va soliq hisobi, AQSH logistika (US Trucking) kompaniyalari uchun QuickBooks Online va US GAAP asosida boshqaruv hisobi — bitta professional jamoa qo‘lida.
+        </p>
+
+        <div class="pt-2 flex flex-wrap items-center gap-4">
+          <a href="#contact" class="px-7 py-3.5 rounded-full bg-gold text-burgundy-dark font-bold text-sm tracking-wide hover:bg-gold-light transition-colors shadow-lg" data-i18n="hero_btn_primary">
+            Bepul tahlil olish
+          </a>
+          <a href="#knowledge" class="px-7 py-3.5 rounded-full border border-gold/50 text-ivory font-medium text-sm hover:bg-white/10 transition-colors" data-i18n="hero_btn_secondary">
+            FA Qo‘llanmalarni o‘qish
+          </a>
+        </div>
+
+        <div class="pt-6 grid grid-cols-3 gap-6 border-t border-gold/20 max-w-lg">
+          <div>
+            <div class="brand-serif text-2xl sm:text-3xl font-bold text-gold">BHMS & 1C</div>
+            <div class="text-xs text-stone-300 mt-0.5" data-i18n="stat_1">Mahalliy soliq & hisob</div>
+          </div>
+          <div>
+            <div class="brand-serif text-2xl sm:text-3xl font-bold text-gold">US GAAP</div>
+            <div class="text-xs text-stone-300 mt-0.5" data-i18n="stat_2">QuickBooks & Logistics</div>
+          </div>
+          <div>
+            <div class="brand-serif text-2xl sm:text-3xl font-bold text-gold">IFRS</div>
+            <div class="text-xs text-stone-300 mt-0.5" data-i18n="stat_3">Xalqaro transformatsiya</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Card: Executive Summary -->
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl bg-burgundy-dark/80 backdrop-blur-md border border-gold/35 p-6 sm:p-8 shadow-2xl space-y-6">
+          <div class="flex items-center justify-between border-b border-gold/20 pb-4">
+            <div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-gold" data-i18n="card_label">Nachtigal Standard</span>
+              <h3 class="brand-serif text-2xl font-bold text-white mt-0.5" data-i18n="card_title">Nima uchun gibrid yondashuv?</h3>
+            </div>
+            <span class="px-2.5 py-1 rounded bg-gold/15 text-gold text-xs font-semibold">2026</span>
+          </div>
+
+          <ul class="space-y-4 text-sm text-stone-200">
+            <li class="flex items-start gap-3">
+              <span class="text-gold font-bold mt-0.5">01.</span>
+              <span data-i18n="card_point_1"><strong>Mahalliy aniqlik:</strong> O‘zbekiston Soliq kodeksi va 21-son BHMS bo‘yicha xatosiz 1C yuritish va hisobotlar.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-gold font-bold mt-0.5">02.</span>
+              <span data-i18n="card_point_2"><strong>AQSH Logistika (Trucking) tajribasi:</strong> Faktoring, driver settlement, IFTA va QuickBooks Online P&L nazorati.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-gold font-bold mt-0.5">03.</span>
+              <span data-i18n="card_point_3"><strong>Shaffof moliyaviy ko‘rsatkichlar:</strong> Egasi uchun tushunarli Cash Flow va sof foyda hisoboti.</span>
+            </li>
+          </ul>
+
+          <div class="pt-2">
+            <a href="https://instagram.com/nachtigal.fg" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-gold/25 transition-colors text-xs text-gold-light">
+              <span>Instagram: <strong>@nachtigal.fg</strong></span>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="py-20 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl mb-14">
+      <span class="text-xs font-bold uppercase tracking-[0.2em] text-burgundy" data-i18n="srv_tag">Yo‘nalishlar</span>
+      <h2 class="brand-serif text-3xl sm:text-4xl font-bold text-charcoal mt-2" data-i18n="srv_title">Biznesingiz ko‘lamiga mos buxgalteriya yechimlari</h2>
+      <p class="text-stone-600 mt-3 text-sm sm:text-base" data-i18n="srv_desc">Mahalliy korxonalardan tortib AQSH bozorida ishlovchi logistika kompaniyalarigacha — har bir yo‘nalish alohida standart asosida yuritiladi.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-7">
+      <!-- Service 1: National BHMS -->
+      <div class="rounded-2xl bg-white p-7 border border-stone-200 card-hover flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-burgundy/10 text-burgundy flex items-center justify-center font-bold brand-serif text-xl mb-6">
+            BHMS
+          </div>
+          <h3 class="brand-serif text-2xl font-bold text-charcoal" data-i18n="srv_1_title">Milliy Buxgalteriya & 1C</h3>
+          <p class="text-stone-600 text-sm mt-2.5 leading-relaxed" data-i18n="srv_1_desc">O‘zbekistondagi MChJ va YaTTlar uchun to‘liq buxgalteriya autsorsingi va soliq xavfsizligi.</p>
+          <ul class="mt-5 space-y-2.5 text-sm text-stone-700 border-t border-stone-100 pt-5">
+            <li class="flex items-center gap-2"><span class="text-burgundy">•</span> <span data-i18n="srv_1_li1">1C 8.3 bazasini noldan yuritish va tiklash</span></li>
+            <li class="flex items-center gap-2"><span class="text-burgundy">•</span> <span data-i18n="srv_1_li2">Soliq hisobotlari (QQS, Foyda, Aylanma, JShDS)</span></li>
+            <li class="flex items-center gap-2"><span class="text-burgundy">•</span> <span data-i18n="srv_1_li3">Didox, My.soliq va bank-klient nazorati</span></li>
+            <li class="flex items-center gap-2"><span class="text-burgundy">•</span> <span data-i18n="srv_1_li4">Kadrlar hisobi va oylik maosh hisob-kitobi</span></li>
+          </ul>
+        </div>
+        <div class="mt-7 pt-4 border-t border-stone-100">
+          <a href="#contact" class="text-xs font-bold uppercase tracking-wider text-burgundy hover:text-gold-dark transition-colors" data-i18n="srv_link">Tarifni bilish →</a>
+        </div>
+      </div>
+
+      <!-- Service 2: US GAAP & Logistics (Featured) -->
+      <div class="rounded-2xl burgundy-gradient text-ivory p-7 border border-gold/50 card-hover flex flex-col justify-between relative shadow-xl">
+        <div class="absolute top-5 right-5 px-2.5 py-1 rounded-full bg-gold/20 border border-gold/40 text-gold-light text-[10px] font-bold uppercase tracking-wider" data-i18n="srv_2_badge">
+          US Logistics Focus
+        </div>
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-gold/20 text-gold flex items-center justify-center font-bold brand-serif text-xl mb-6">
+            GAAP
+          </div>
+          <h3 class="brand-serif text-2xl font-bold text-white" data-i18n="srv_2_title">US GAAP & Trucking Bookkeeping</h3>
+          <p class="text-stone-200/90 text-sm mt-2.5 leading-relaxed" data-i18n="srv_2_desc">AQSH logistika (carrier/dispatch) va xizmat ko‘rsatish kompaniyalari uchun QuickBooks Online hisobi.</p>
+          <ul class="mt-5 space-y-2.5 text-sm text-stone-200 border-t border-gold/20 pt-5">
+            <li class="flex items-center gap-2"><span class="text-gold">•</span> <span data-i18n="srv_2_li1">QuickBooks Online kundalik tranzaksiyalar</span></li>
+            <li class="flex items-center gap-2"><span class="text-gold">•</span> <span data-i18n="srv_2_li2">Factoring, Fuel card va Driver settlement</span></li>
+            <li class="flex items-center gap-2"><span class="text-gold">•</span> <span data-i18n="srv_2_li3">Oylik P&L, Balance Sheet va Cash Flow</span></li>
+            <li class="flex items-center gap-2"><span class="text-gold">•</span> <span data-i18n="srv_2_li4">AQSH CPA (Tax Return) uchun tayyor baza</span></li>
+          </ul>
+        </div>
+        <div class="mt-7 pt-4 border-t border-gold/20">
+          <a href="#contact" class="text-xs font-bold uppercase tracking-wider text-gold hover:text-gold-light transition-colors" data-i18n="srv_link">Batafsil ma'lumot →</a>
+        </div>
+      </div>
+
+      <!-- Service 3: IFRS & Consulting -->
+      <div class="rounded-2xl bg-white p-7 border border-stone-200 card-hover flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-xl bg-stone-100 text-charcoal flex items-center justify-center font-bold brand-serif text-xl">
+              IFRS
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-stone-100 text-stone-600 text-[10px] font-semibold uppercase tracking-wider" data-i18n="srv_3_badge">
+              Tez kunda / So‘rov asosida
+            </span>
+          </div>
+          <h3 class="brand-serif text-2xl font-bold text-charcoal" data-i18n="srv_3_title">IFRS (MHXS) & Moliyaviy Tahlil</h3>
+          <p class="text-stone-600 text-sm mt-2.5 leading-relaxed" data-i18n="srv_3_desc">Investorlar va xalqaro hamkorlar bilan ishlovchi kompaniyalar uchun hisobotlarni xalqaro standartlarga o‘tkazish.</p>
+          <ul class="mt-5 space-y-2.5 text-sm text-stone-700 border-t border-stone-100 pt-5">
+            <li class="flex items-center gap-2"><span class="text-burgundy">•</span> <span data-i18n="srv_3_li1">BHMS dan IFRS (MHXS) ga transformatsiya</span></li>
+            <li class="flex items-center gap-2"><span class="text-burgundy">•</span> <span data-i18n="srv_3_li2">Boshqaruv hisobi (Management Reporting)</span></li>
+            <li class="flex items-center gap-2"><span class="text-burgundy">•</span> <span data-i18n="srv_3_li3">Debitorlik va ombor zaxiralari auditi</span></li>
+            <li class="flex items-center gap-2"><span class="text-burgundy">•</span> <span data-i18n="srv_3_li4">Moliyaviy modellashtirish (Excel)</span></li>
+          </ul>
+        </div>
+        <div class="mt-7 pt-4 border-t border-stone-100">
+          <a href="#contact" class="text-xs font-bold uppercase tracking-wider text-burgundy hover:text-gold-dark transition-colors" data-i18n="srv_link">So‘rov qoldirish →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON TABLE: BHMS vs US GAAP vs IFRS -->
+  <section id="standards" class="py-16 bg-stone-100/80 border-y border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-burgundy" data-i18n="comp_tag">Standartlar farqi</span>
+        <h2 class="brand-serif text-3xl font-bold text-charcoal mt-2" data-i18n="comp_title">BHMS, US GAAP va IFRS: Asosiy farqlar nimada?</h2>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-stone-200 bg-white shadow-sm">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="burgundy-gradient text-ivory">
+              <th class="p-4 font-semibold" data-i18n="th_1">Mezon</th>
+              <th class="p-4 font-semibold">O‘zbekiston (BHMS)</th>
+              <th class="p-4 font-semibold text-gold-light">AQSH (US GAAP)</th>
+              <th class="p-4 font-semibold">Xalqaro (IFRS / MHXS)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-stone-200 text-stone-700">
+            <tr>
+              <td class="p-4 font-semibold text-charcoal" data-i18n="td_1_1">Asosiy dastur</td>
+              <td class="p-4">1C:Buxgalteriya 8.3, Didox</td>
+              <td class="p-4 font-medium text-burgundy">QuickBooks Online, Xero</td>
+              <td class="p-4">ERP / 1C IFRS / Excel</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-semibold text-charcoal" data-i18n="td_2_1">Ombor (Inventar) usuli</td>
+              <td class="p-4">FIFO, AVECO (LIFO yo‘q)</td>
+              <td class="p-4 font-medium text-burgundy">FIFO, LIFO, Weighted Avg</td>
+              <td class="p-4">FIFO, Weighted Avg (LIFO taqiqlangan)</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-semibold text-charcoal" data-i18n="td_3_1">Debitorlik qarzlari (Bad Debt)</td>
+              <td class="p-4">Dargumon qarzlar rezervi (21-son BHMS)</td>
+              <td class="p-4 font-medium text-burgundy">CECL / Allowance Method</td>
+              <td class="p-4">IFRS 9 (Expected Credit Loss)</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-semibold text-charcoal" data-i18n="td_4_1">Asosiy maqsad</td>
+              <td class="p-4">Soliq va davlat hisobotlari</td>
+              <td class="p-4 font-medium text-burgundy">Investorlar, bank va CPA hisobi</td>
+              <td class="p-4">Xalqaro kapital va shaffoflik</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FA KNOWLEDGE BASE (EDUCATIONAL SECTION) -->
+  <section id="knowledge" class="py-20 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+      <div class="max-w-2xl">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-burgundy" data-i18n="kb_tag">FA Knowledge Base</span>
+        <h2 class="brand-serif text-3xl sm:text-4xl font-bold text-charcoal mt-2" data-i18n="kb_title">Moliyaviy Hisob (Financial Accounting) bo‘yicha foydali qo‘llanmalar</h2>
+        <p class="text-stone-600 mt-2.5 text-sm sm:text-base" data-i18n="kb_desc">Tadbirkorlar, logistika menejerlari va bo‘lajak moliyachilar uchun amaliy tahlillar va standartlar sharhi.</p>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- Article 1 -->
+      <article onclick="openArticle(0)" class="cursor-pointer rounded-2xl bg-white p-6 sm:p-7 border border-stone-200 card-hover group">
+        <div class="flex items-center justify-between text-xs text-stone-500 mb-3">
+          <span class="px-2.5 py-1 rounded bg-burgundy/10 text-burgundy font-semibold">US GAAP & BHMS</span>
+          <span>4 min o‘qish</span>
+        </div>
+        <h3 class="brand-serif text-2xl font-bold text-charcoal group-hover:text-burgundy transition-colors">
+          Debitorlik qarzlari va Bad Debt Expense: Hisobdan chiqarish foydaga ta'sir qiladimi?
+        </h3>
+        <p class="text-stone-600 text-sm mt-2.5 line-clamp-2">
+          Allowance usulida umidsiz qarzni hisobdan chiqarganda (Write-off) nima uchun Net Accounts Receivable va sof foyda o‘zgarmasligini amaliy misolda ko‘ramiz.
+        </p>
+        <div class="mt-4 text-xs font-bold text-burgundy flex items-center gap-1">
+          <span>To‘liq o‘qish</span> <span>→</span>
+        </div>
+      </article>
+
+      <!-- Article 2 -->
+      <article onclick="openArticle(1)" class="cursor-pointer rounded-2xl bg-white p-6 sm:p-7 border border-stone-200 card-hover group">
+        <div class="flex items-center justify-between text-xs text-stone-500 mb-3">
+          <span class="px-2.5 py-1 rounded bg-gold/20 text-burgundy-dark font-semibold">US Trucking</span>
+          <span>5 min o‘qish</span>
+        </div>
+        <h3 class="brand-serif text-2xl font-bold text-charcoal group-hover:text-burgundy transition-colors">
+          US Logistika kompaniyalarida QuickBooks Online: Faktoring va Driver Settlement xatolari
+        </h3>
+        <p class="text-stone-600 text-sm mt-2.5 line-clamp-2">
+          Faktoring komissiyasini (2-3%) to‘g‘ri kiritmaslik va haydovchi oyligidan ushlanmalarni noto‘g‘ri aks ettirish P&L hisobotini qanday buzadi?
+        </p>
+        <div class="mt-4 text-xs font-bold text-burgundy flex items-center gap-1">
+          <span>To‘liq o‘qish</span> <span>→</span>
+        </div>
+      </article>
+
+      <!-- Article 3 -->
+      <article onclick="openArticle(2)" class="cursor-pointer rounded-2xl bg-white p-6 sm:p-7 border border-stone-200 card-hover group">
+        <div class="flex items-center justify-between text-xs text-stone-500 mb-3">
+          <span class="px-2.5 py-1 rounded bg-burgundy/10 text-burgundy font-semibold">Inventory & COGS</span>
+          <span>3 min o‘qish</span>
+        </div>
+        <h3 class="brand-serif text-2xl font-bold text-charcoal group-hover:text-burgundy transition-colors">
+          FIFO, Weighted Average va LIFO: Nima uchun IFRS va BHMS da LIFO taqiqlangan?
+        </h3>
+        <p class="text-stone-600 text-sm mt-2.5 line-clamp-2">
+          Inflyatsiya sharoitida tovar tannarxini (COGS) baholash usullari sof foyda va soliq bazasiga qanday ta'sir qilishini tahlil qilamiz.
+        </p>
+        <div class="mt-4 text-xs font-bold text-burgundy flex items-center gap-1">
+          <span>To‘liq o‘qish</span> <span>→</span>
+        </div>
+      </article>
+
+      <!-- Article 4 -->
+      <article onclick="openArticle(3)" class="cursor-pointer rounded-2xl bg-white p-6 sm:p-7 border border-stone-200 card-hover group">
+        <div class="flex items-center justify-between text-xs text-stone-500 mb-3">
+          <span class="px-2.5 py-1 rounded bg-stone-100 text-stone-700 font-semibold">Cash Flow vs Profit</span>
+          <span>4 min o‘qish</span>
+        </div>
+        <h3 class="brand-serif text-2xl font-bold text-charcoal group-hover:text-burgundy transition-colors">
+          Hisobotda foyda bor, lekin kassada pul yo‘q: P&L va Cash Flow farqi
+        </h3>
+        <p class="text-stone-600 text-sm mt-2.5 line-clamp-2">
+          Accrual (hisoblash) tamoyili asosida yuritiladigan buxgalteriyada naqd pul oqimini nazorat qilishning 3 ta asosiy qoidasi.
+        </p>
+        <div class="mt-4 text-xs font-bold text-burgundy flex items-center gap-1">
+          <span>To‘liq o‘qish</span> <span>→</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT & LEAD CAPTURE -->
+  <section id="contact" class="py-20 burgundy-gradient text-ivory">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-5">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold" data-i18n="cnt_tag">Hamkorlik</span>
+        <h2 class="brand-serif text-3xl sm:text-5xl font-bold text-white leading-tight" data-i18n="cnt_title">
+          Moliyaviy hisobingizni tartibga keltiramiz
+        </h2>
+        <p class="text-stone-200/90 text-sm sm:text-base leading-relaxed" data-i18n="cnt_desc">
+          Kompaniyangiz holatini bepul ko‘rib chiqamiz (1C yoki QuickBooks Online) va sizga optimal yechim taklif qilamiz.
+        </p>
+
+        <div class="pt-4 space-y-3 text-sm">
+          <div class="flex items-center gap-3 text-stone-200">
+            <span class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-gold">📍</span>
+            <span>Toshkent, O‘zbekiston (Masofaviy xizmat: O‘zbekiston & AQSH)</span>
+          </div>
+          <div class="flex items-center gap-3 text-stone-200">
+            <span class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-gold">📱</span>
+            <a href="https://instagram.com/nachtigal.fg" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">Instagram: @nachtigal.fg</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <form onsubmit="handleFormSubmit(event)" class="rounded-2xl bg-white text-charcoal p-6 sm:p-8 shadow-2xl space-y-4">
+          <h3 class="brand-serif text-2xl font-bold text-burgundy" data-i18n="form_title">Konsultatsiyaga yozilish</h3>
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-stone-500 mb-1.5" data-i18n="form_name">Ismingiz</label>
+            <input type="text" required placeholder="Masalan: Jasur" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:outline-none focus:border-burgundy text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-stone-500 mb-1.5" data-i18n="form_phone">Telefon yoki Telegram (@username)</label>
+            <input type="text" required placeholder="+998 90 123 45 67" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:outline-none focus:border-burgundy text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-stone-500 mb-1.5" data-i18n="form_service">Yo‘nalishni tanlang</label>
+            <select class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:outline-none focus:border-burgundy text-sm bg-white">
+              <option>Mahalliy buxgalteriya (BHMS & 1C)</option>
+              <option>US Logistics / QuickBooks Online (US GAAP)</option>
+              <option>IFRS Transformatsiya / Konsalting</option>
+            </select>
+          </div>
+          <button type="submit" class="w-full py-3.5 rounded-xl burgundy-gradient text-gold-light font-bold text-sm tracking-wide uppercase hover:opacity-95 transition-opacity shadow-md" data-i18n="form_submit">
+            So‘rov yuborish
+          </button>
+          <p id="formSuccess" class="hidden text-center text-xs font-semibold text-emerald-700 bg-emerald-50 py-2.5 rounded-lg">
+            Rahmat! So‘rovingiz qabul qilindi. Tez orada bog‘lanamiz.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-charcoal text-stone-400 py-10 border-t border-stone-800 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5">
+        <span class="brand-serif text-lg font-bold text-gold">NACHTIGAL X.T</span>
+        <span>| Financial Group</span>
+      </div>
+      <div>© 2026 Nachtigal X.T Financial Group. Barcha huquqlar himoyalangan.</div>
+      <div class="flex items-center gap-5">
+        <a href="https://instagram.com/nachtigal.fg" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">Instagram</a>
+        <a href="#knowledge" class="hover:text-gold transition-colors">FA Guide</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ARTICLE READER MODAL -->
+  <div id="articleModal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeArticle(event)">
+    <div class="bg-ivory max-w-2xl w-full rounded-2xl p-6 sm:p-8 max-h-[85vh] overflow-y-auto shadow-2xl border border-gold/40 relative" onclick="event.stopPropagation()">
+      <button onclick="forceCloseArticle()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-stone-200/80 hover:bg-burgundy hover:text-white flex items-center justify-center text-sm font-bold transition-colors">✕</button>
+      <span id="modalTag" class="px-2.5 py-1 rounded bg-burgundy/10 text-burgundy text-xs font-semibold"></span>
+      <h3 id="modalTitle" class="brand-serif text-2xl sm:text-3xl font-bold text-charcoal mt-3"></h3>
+      <div id="modalBody" class="mt-5 space-y-4 text-stone-700 text-sm sm:text-base leading-relaxed"></div>
+    </div>
+  </div>
+
+  <script>
+    // Educational Articles Data
+    const articles = [
+      {
+        tag: "US GAAP & BHMS • Financial Accounting",
+        title: "Debitorlik qarzlari va Bad Debt Expense: Hisobdan chiqarish foydaga ta'sir qiladimi?",
+        body: `
+          <p>Ko‘pchilik tadbirkorlar mijoz qarzini to‘lamay ketganda, o‘sha kungi foyda kamayadi deb o‘ylaydi. Ammo xalqaro standartlarda (US GAAP / IFRS) va O‘zbekistonning 21-son BHMS tizimida <strong>Allowance Method (Zaxira usuli)</strong> qo‘llaniladi.</p>
+          <p><strong>1. Davr oxirida baholash (Estimating):</strong> Sotuv amalga oshgan davr oxirida kompaniya qancha qarz qaytmasligini taxmin qiladi va xarajat tan oladi: <br><em>Debit: Bad Debt Expense | Credit: Allowance for Doubtful Accounts</em>.</p>
+          <p><strong>2. Aniq qarzni hisobdan chiqarish (Write-off):</strong> Mijoz bankrot bo‘lganda, xarajat qayta yozilmaydi: <br><em>Debit: Allowance for Doubtful Accounts | Credit: Accounts Receivable</em>.</p>
+          <p class="p-4 rounded-xl bg-burgundy/5 border-l-4 border-burgundy"><strong>Xulosa:</strong> Write-off paytida ham aktiv (AR), ham kontra-aktiv (Allowance) bir xil summaga kamayadi. Shu sababli <strong>Net Accounts Receivable (Sof debitorlik qarzi)</strong> va sof foyda o‘zgarmaydi.</p>
+        `
+      },
+      {
+        tag: "US Logistics • QuickBooks Online",
+        title: "US Logistika kompaniyalarida QuickBooks Online: Faktoring va Driver Settlement xatolari",
+        body: `
+          <p>AQSHda yuk tashish (US Trucking) bilan shug‘ullanuvchi kompaniyalarda pul oqimi tez aylanadi, lekin QuickBooks Online'da 3 ta asosiy xato ko‘p uchraydi:</p>
+          <p><strong>1. Faktoring tushumini noto‘g‘ri kiritish:</strong> Broker $2,000 lik yuk uchun pul to‘laganda, faktoring kompaniyasi 3% ($60) ushlab qolib, bankka $1,940 o‘tkazadi. Agar siz daromadni $1,940 deb kiritsangiz, yalpi daromadingiz (Gross Revenue) kamayib ko‘rinadi. To‘g‘ri yo‘li: daromad $2,000, <em>Factoring Fee</em> xarajati $60 sifatida alohida ko‘rsatilishi shart.</p>
+          <p><strong>2. Fuel Card va IFTA xarajatlari:</strong> Yoqilg‘i kartalaridan yechilgan summalar va haydovchi oyligidan ushlab qolinadigan (escrow/deduction) summalar alohida hisobvaraqda yuritilishi kerak.</p>
+          <p class="p-4 rounded-xl bg-burgundy/5 border-l-4 border-burgundy"><strong>Nachtigal tavsiyasi:</strong> Har hafta yakunida Dispatch jadvali bilan QuickBooks bank ko‘chirmasini (Reconciliation) solishtirib boring.</p>
+        `
+      },
+      {
+        tag: "Inventory Accounting • IFRS vs US GAAP",
+        title: "FIFO, Weighted Average va LIFO: Nima uchun IFRS va BHMS da LIFO taqiqlangan?",
+        body: `
+          <p>Ombor tovarlarini tannarxga o‘tkazishda (COGS) dunyoda uchta asosiy usul mavjud:</p>
+          <ul class="list-disc pl-5 space-y-2">
+            <li><strong>FIFO (First-In, First-Out):</strong> Birinchi kirgan tovar birinchi sotiladi. O‘zbekiston (BHMS), IFRS va US GAAP da ruxsat etilgan.</li>
+            <li><strong>Weighted Average (O‘rtacha tortilgan qiymat):</strong> Har bir kirimdan keyin o‘rtacha narx qayta hisoblanadi.</li>
+            <li><strong>LIFO (Last-In, First-Out):</strong> Oxirgi kirgan qimmat tovar birinchi sotiladi. Faqat <strong>US GAAP (AQSH)</strong> da ruxsat etilgan.</li>
+          </ul>
+          <p class="p-4 rounded-xl bg-burgundy/5 border-l-4 border-burgundy"><strong>Nima uchun taqiqlangan?</strong> Narxlar oshib borayotgan davrda LIFO usuli tannarxni sun'iy oshirib, foydani va to‘lanadigan soliqni kamaytirib ko‘rsatadi, balansdagi ombor qoldig‘i esa eskirgan narxlarda qolib ketadi.</p>
+        `
+      },
+      {
+        tag: "Management Accounting • Cash Flow",
+        title: "Hisobotda foyda bor, lekin kassada pul yo‘q: P&L va Cash Flow farqi",
+        body: `
+          <p>Tadbirkorlarning eng ko‘p beradigan savoli: <em>"Buxgalter 50 mln so‘m foyda ko‘rsatyapti, lekin hisob raqamda pul yo‘q — pul qayerda?"</em></p>
+          <p>Buning sababi <strong>Accrual Accounting (Hisoblash tamoyili)</strong>: daromad pul tushganda emas, yuk yetkazib berilganda yoki xizmat ko‘rsatilganda tan olinadi.</p>
+          <p>Pul odatda 3 joyda "muzlab" qoladi: <strong>1) Debitorlik qarzlarida</strong> (mijozlar hali to‘lamagan), <strong>2) Ombor zaxiralarida</strong> (ortiqcha tovar sotib olingan), <strong>3) Asosiy vositalar xaridida</strong> (texnika sotib olingan, lekin u P&L ga birdaniga xarajat bo‘lib tushmaydi).</p>
+        `
+      }
+    ];
+
+    function openArticle(index) {
+      const art = articles[index];
+      document.getElementById('modalTag').textContent = art.tag;
+      document.getElementById('modalTitle').textContent = art.title;
+      document.getElementById('modalBody').innerHTML = art.body;
+      document.getElementById('articleModal').classList.remove('hidden');
+    }
+
+    function closeArticle(e) {
+      if (e.target.id === 'articleModal') forceCloseArticle();
+    }
+
+    function forceCloseArticle() {
+      document.getElementById('articleModal').classList.add('hidden');
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      document.getElementById('formSuccess').classList.remove('hidden');
+      e.target.reset();
+    }
+
+    // Bilingual dictionary (UZ / EN)
+    const translations = {
+      uz: {
+        nav_services: "Xizmatlar",
+        nav_standards: "Standartlar",
+        nav_knowledge: "FA Bilimlar bazasi",
+        nav_contact: "Aloqa",
+        nav_cta: "Konsultatsiya",
+        hero_badge: "BHMS • US GAAP • IFRS Outsourcing",
+        hero_title: 'Milliy va Xalqaro standartlar asosida <span class="text-gold italic">aniq moliyaviy boshqaruv</span>',
+        hero_subtitle: "O‘zbekiston bizneslari uchun 1C va soliq hisobi, AQSH logistika (US Trucking) kompaniyalari uchun QuickBooks Online va US GAAP asosida boshqaruv hisobi — bitta professional jamoa qo‘lida.",
+        hero_btn_primary: "Bepul tahlil olish",
+        hero_btn_secondary: "FA Qo‘llanmalarni o‘qish",
+        stat_1: "Mahalliy soliq & hisob",
+        stat_2: "QuickBooks & Logistics",
+        stat_3: "Xalqaro transformatsiya",
+        card_label: "Nachtigal Standard",
+        card_title: "Nima uchun gibrid yondashuv?",
+        card_point_1: "<strong>Mahalliy aniqlik:</strong> O‘zbekiston Soliq kodeksi va 21-son BHMS bo‘yicha xatosiz 1C yuritish va hisobotlar.",
+        card_point_2: "<strong>AQSH Logistika (Trucking) tajribasi:</strong> Faktoring, driver settlement, IFTA va QuickBooks Online P&L nazorati.",
+        card_point_3: "<strong>Shaffof moliyaviy ko‘rsatkichlar:</strong> Egasi uchun tushunarli Cash Flow va sof foyda hisoboti.",
+        srv_tag: "Yo‘nalishlar",
+        srv_title: "Biznesingiz ko‘lamiga mos buxgalteriya yechimlari",
+        srv_desc: "Mahalliy korxonalardan tortib AQSH bozorida ishlovchi logistika kompaniyalarigacha — har bir yo‘nalish alohida standart asosida yuritiladi.",
+        srv_1_title: "Milliy Buxgalteriya & 1C",
+        srv_1_desc: "O‘zbekistondagi MChJ va YaTTlar uchun to‘liq buxgalteriya autsorsingi va soliq xavfsizligi.",
+        srv_1_li1: "1C 8.3 bazasini noldan yuritish va tiklash",
+        srv_1_li2: "Soliq hisobotlari (QQS, Foyda, Aylanma, JShDS)",
+        srv_1_li3: "Didox, My.soliq va bank-klient nazorati",
+        srv_1_li4: "Kadrlar hisobi va oylik maosh hisob-kitobi",
+        srv_2_badge: "US Logistics Focus",
+        srv_2_title: "US GAAP & Trucking Bookkeeping",
+        srv_2_desc: "AQSH logistika (carrier/dispatch) va xizmat ko‘rsatish kompaniyalari uchun QuickBooks Online hisobi.",
+        srv_2_li1: "QuickBooks Online kundalik tranzaksiyalar",
+        srv_2_li2: "Factoring, Fuel card va Driver settlement",
+        srv_2_li3: "Oylik P&L, Balance Sheet va Cash Flow",
+        srv_2_li4: "AQSH CPA (Tax Return) uchun tayyor baza",
+        srv_3_badge: "Tez kunda / So‘rov asosida",
+        srv_3_title: "IFRS (MHXS) & Moliyaviy Tahlil",
+        srv_3_desc: "Investorlar va xalqaro hamkorlar bilan ishlovchi kompaniyalar uchun hisobotlarni xalqaro standartlarga o‘tkazish.",
+        srv_3_li1: "BHMS dan IFRS (MHXS) ga transformatsiya",
+        srv_3_li2: "Boshqaruv hisobi (Management Reporting)",
+        srv_3_li3: "Debitorlik va ombor zaxiralari auditi",
+        srv_3_li4: "Moliyaviy modellashtirish (Excel)",
+        srv_link: "Batafsil ma'lumot →",
+        comp_tag: "Standartlar farqi",
+        comp_title: "BHMS, US GAAP va IFRS: Asosiy farqlar nimada?",
+        th_1: "Mezon",
+        td_1_1: "Asosiy dastur",
+        td_2_1: "Ombor (Inventar) usuli",
+        td_3_1: "Debitorlik qarzlari (Bad Debt)",
+        td_4_1: "Asosiy maqsad",
+        kb_tag: "FA Knowledge Base",
+        kb_title: "Moliyaviy Hisob (Financial Accounting) bo‘yicha foydali qo‘llanmalar",
+        kb_desc: "Tadbirkorlar, logistika menejerlari va bo‘lajak moliyachilar uchun amaliy tahlillar va standartlar sharhi.",
+        cnt_tag: "Hamkorlik",
+        cnt_title: "Moliyaviy hisobingizni tartibga keltiramiz",
+        cnt_desc: "Kompaniyangiz holatini bepul ko‘rib chiqamiz (1C yoki QuickBooks Online) va sizga optimal yechim taklif qilamiz.",
+        form_title: "Konsultatsiyaga yozilish",
+        form_name: "Ismingiz",
+        form_phone: "Telefon yoki Telegram (@username)",
+        form_service: "Yo‘nalishni tanlang",
+        form_submit: "So‘rov yuborish"
+      },
+      en: {
+        nav_services: "Services",
+        nav_standards: "Standards",
+        nav_knowledge: "FA Knowledge Base",
+        nav_contact: "Contact",
+        nav_cta: "Consultation",
+        hero_badge: "NAS • US GAAP • IFRS Outsourcing",
+        hero_title: 'Precision Financial Management under <span class="text-gold italic">National & Global Standards</span>',
+        hero_subtitle: "1C and tax compliance for Uzbekistan businesses, plus QuickBooks Online & US GAAP management accounting for US Trucking companies — unified under one roof.",
+        hero_btn_primary: "Get Free Review",
+        hero_btn_secondary: "Read FA Guides",
+        stat_1: "Local Tax & 1C",
+        stat_2: "QuickBooks & Logistics",
+        stat_3: "Global Transformation",
+        card_label: "Nachtigal Standard",
+        card_title: "Why a Hybrid Approach?",
+        card_point_1: "<strong>Local Precision:</strong> Error-free 1C accounting and tax reporting under Uzbekistan Tax Code & NAS #21.",
+        card_point_2: "<strong>US Trucking Expertise:</strong> Factoring, driver settlements, IFTA tracking, and QuickBooks Online P&L.",
+        card_point_3: "<strong>Transparent Metrics:</strong> Owner-ready Cash Flow and net profitability reporting.",
+        srv_tag: "Practice Areas",
+        srv_title: "Accounting Solutions Tailored to Your Scale",
+        srv_desc: "From local enterprises to US-based logistics carriers — each practice runs on dedicated accounting standards.",
+        srv_1_title: "National Accounting & 1C",
+        srv_1_desc: "Full-cycle accounting outsourcing and tax compliance for LLCs and sole proprietors in Uzbekistan.",
+        srv_1_li1: "1C 8.3 setup, cleanup, and daily bookkeeping",
+        srv_1_li2: "Tax filings (VAT, Corporate Profit, Turnover, Payroll)",
+        srv_1_li3: "Didox, My.soliq, and banking reconciliation",
+        srv_1_li4: "HR records and monthly payroll calculation",
+        srv_2_badge: "US Logistics Focus",
+        srv_2_title: "US GAAP & Trucking Bookkeeping",
+        srv_2_desc: "Dedicated QuickBooks Online bookkeeping for US trucking carriers, dispatchers, and service LLCs.",
+        srv_2_li1: "Daily QuickBooks Online categorization & bank feeds",
+        srv_2_li2: "Factoring fees, fuel cards, and driver settlements",
+        srv_2_li3: "Monthly P&L, Balance Sheet, and Cash Flow",
+        srv_2_li4: "CPA-ready books for US Tax Return filing",
+        srv_3_badge: "Coming Soon / On Request",
+        srv_3_title: "IFRS & Financial Advisory",
+        srv_3_desc: "Financial statement transformation for companies working with international investors and partners.",
+        srv_3_li1: "NAS to IFRS financial statement transformation",
+        srv_3_li2: "Executive Management Reporting",
+        srv_3_li3: "Accounts Receivable & Inventory audit",
+        srv_3_li4: "Custom Excel financial modeling",
+        srv_link: "Learn more →",
+        comp_tag: "Standards Overview",
+        comp_title: "NAS (BHMS), US GAAP & IFRS: Key Differences",
+        th_1: "Criteria",
+        td_1_1: "Primary Software",
+        td_2_1: "Inventory Costing",
+        td_3_1: "Bad Debt Accounting",
+        td_4_1: "Primary Objective",
+        kb_tag: "FA Knowledge Base",
+        kb_title: "Financial Accounting Guides & Practical Insights",
+        kb_desc: "Practical breakdowns of accounting standards for business owners, logistics managers, and finance professionals.",
+        cnt_tag: "Partnership",
+        cnt_title: "Let’s Bring Structure to Your Financials",
+        cnt_desc: "We offer a complimentary initial review of your 1C or QuickBooks Online setup and propose a tailored roadmap.",
+        form_title: "Request a Consultation",
+        form_name: "Your Name",
+        form_phone: "Phone or Telegram (@username)",
+        form_service: "Select Practice Area",
+        form_submit: "Submit Request"
+      }
+    };
+
+    let currentLang = 'uz';
+    function toggleLanguage() {
+      currentLang = currentLang === 'uz' ? 'en' : 'uz';
+      document.documentElement.lang = currentLang;
+      const dict = translations[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.innerHTML = dict[key];
+        }
+      });
+    }
+  </script>
+</body>
+</html>
