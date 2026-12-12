@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { Lock, UserPlus, LogIn, AlertCircle } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
@@ -10,7 +9,6 @@ import { useLanguage } from "@/components/LanguageProvider";
 
 export default function AuthPage() {
   const { lang } = useLanguage();
-  const router = useRouter();
   const configured = isSupabaseConfigured();
 
   const [mode, setMode] = useState<"login" | "register">("login");
@@ -46,14 +44,13 @@ export default function AuthPage() {
           password,
         });
         if (signInError) throw signInError;
-        router.push("/savol-javob");
-        router.refresh();
+        window.location.assign("/savol-javob/");
       } else {
         const { data, error: signUpError } = await supabase.auth.signUp({
           email,
           password,
           options: {
-            emailRedirectTo: `${window.location.origin}/auth/callback`,
+            emailRedirectTo: `${window.location.origin}/auth/callback/`,
             data: {
               full_name: fullName.trim(),
               role,
@@ -64,8 +61,7 @@ export default function AuthPage() {
         if (signUpError) throw signUpError;
 
         if (data.session) {
-          router.push("/savol-javob");
-          router.refresh();
+          window.location.assign("/savol-javob/");
         } else {
           setMessage(
             lang === "uz"

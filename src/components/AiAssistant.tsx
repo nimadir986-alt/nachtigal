@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { X, Send, Sparkles, ArrowUpRight } from "lucide-react";
+import { buildKnowledgeFallback } from "@/lib/knowledge-assistant";
 import { useLanguage } from "./LanguageProvider";
 
 interface SuggestedLink {
@@ -45,7 +46,7 @@ export function AiAssistant() {
     }
   }, [messages, open, loading]);
 
-  const sendMessage = async (text: string) => {
+  const sendMessage = (text: string) => {
     const trimmed = text.trim();
     if (!trimmed || loading) return;
 
@@ -56,20 +57,7 @@ export function AiAssistant() {
     setLoading(true);
 
     try {
-      const res = await fetch("/api/assistant", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          message: trimmed,
-          lang,
-          history: nextHistory.map((m) => ({
-            role: m.role,
-            content: m.content,
-          })),
-        }),
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "Xatolik");
+      const data = buildKnowledgeFallback(trimmed, lang);
 
       setMessages((prev) => [
         ...prev,

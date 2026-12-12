@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: lesson.summary.uz,
     keywords: lesson.seoKeywords,
     alternates: {
-      canonical: `/darslar/${lesson.slug}`,
+      canonical: `/darslar/${lesson.slug}/`,
     },
     openGraph: {
       type: "article",

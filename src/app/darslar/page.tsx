@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     "moliyaviy hisob asoslari",
   ],
   alternates: {
-    canonical: "/darslar",
+    canonical: "/darslar/",
   },
 };
 

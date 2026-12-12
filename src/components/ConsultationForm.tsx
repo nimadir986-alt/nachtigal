@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import { createClient } from "@/lib/supabase/client";
 import { useLanguage } from "./LanguageProvider";
 
 export function ConsultationForm({
@@ -24,16 +25,12 @@ export function ConsultationForm({
     setErrorMsg(null);
 
     try {
-      const res = await fetch("/api/consultations", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, contact, service, notes }),
-      });
-
-      const data = await res.json();
-      if (!res.ok) {
-        throw new Error(data.error || "Xatolik yuz berdi");
-      }
+      const client = createClient();
+      if (!client) throw new Error("Supabase sozlanmagan / not configured");
+      if (name.trim().length < 2 || contact.trim().length < 4 || !service.trim()) throw new Error("Ma’lumotlarni to‘liq kiriting / Complete the form");
+      const { data: { user } } = await client.auth.getUser();
+      const { error } = await client.from("consultations").insert({ name: name.trim(), contact: contact.trim(), service: service.trim(), notes: notes.trim() || null, user_id: user?.id ?? null });
+      if (error) throw new Error(error.message);
 
       setSuccessMsg(
         lang === "uz"

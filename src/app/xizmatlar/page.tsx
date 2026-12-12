@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     "IFRS transformatsiya",
   ],
   alternates: {
-    canonical: "/xizmatlar",
+    canonical: "/xizmatlar/",
   },
 };
 

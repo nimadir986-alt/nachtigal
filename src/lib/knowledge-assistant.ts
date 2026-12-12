@@ -1,19 +1,13 @@
-import { NextResponse } from "next/server";
 import { LESSONS } from "@/data/lessons";
 import { SERVICE_TRACKS } from "@/data/services";
 import { STANDARDS_FAQ } from "@/data/standards";
-
-interface ChatMessage {
-  role: "user" | "assistant";
-  content: string;
-}
 
 interface SuggestedLink {
   label: string;
   href: string;
 }
 
-function buildKnowledgeFallback(
+export function buildKnowledgeFallback(
   query: string,
   lang: "uz" | "en"
 ): { reply: string; links: SuggestedLink[] } {
@@ -145,90 +139,4 @@ function buildKnowledgeFallback(
       { label: lang === "uz" ? "Savol-Javob" : "Q&A Forum", href: "/savol-javob" },
     ],
   };
-}
-
-export async function POST(request: Request) {
-  try {
-    const body = await request.json();
-    const message = String(body?.message ?? "").trim();
-    const lang: "uz" | "en" = body?.lang === "en" ? "en" : "uz";
-    const history: ChatMessage[] = Array.isArray(body?.history)
-      ? body.history.slice(-6)
-      : [];
-
-    if (!message || message.length < 2) {
-      return NextResponse.json(
-        { error: "Savolingizni kiriting." },
-        { status: 400 }
-      );
-    }
-
-    const geminiKey = process.env.GEMINI_API_KEY?.trim();
-
-    if (geminiKey) {
-      const systemInstruction = `Siz NACHTIGAL X.T Financial Group saytining rasmiy AI yordamchisisiz.
-Sohangiz: O'zbekiston buxgalteriyasi (BHMS, 21-son BHMS, 1C 8.3, QQS, Didox), AQSH logistika buxgalteriyasi (US GAAP, QuickBooks Online, US Trucking, Faktoring, Driver Settlement, IFTA) va IFRS (MHXS).
-Sayt bo'limlari:
-- /xizmatlar — Mijozlar uchun autsorsing va konsultatsiya
-- /darslar — Amaliy buxgalteriya darslari
-- /standartlar — BHMS, US GAAP va IFRS qiyosiy jadvali
-- /savol-javob — Ro'yxatdan o'tganlar uchun savol-javob forumi
-- /kirish — Ro'yxatdan o'tish va kirish
-Qoidalar:
-1. Foydalanuvchi qaysi tilda yozsa (${lang === "en" ? "English" : "O'zbekcha"}), shu tilda aniq, qisqa va professional javob bering.
-2. Buxgalteriya javoblarida kerak bo'lsa Debit/Credit misol keltiring, lekin murakkab soliq masalalarida saytdagi /savol-javob yoki /xizmatlar orqali konsultatsiya olishni tavsiya qiling.`;
-
-      const contents = [
-        ...history.map((m) => ({
-          role: m.role === "assistant" ? "model" : "user",
-          parts: [{ text: m.content }],
-        })),
-        { role: "user", parts: [{ text: message }] },
-      ];
-
-      const res = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(
-          geminiKey
-        )}`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            systemInstruction: { parts: [{ text: systemInstruction }] },
-            contents,
-            generationConfig: {
-              temperature: 0.4,
-              maxOutputTokens: 600,
-            },
-          }),
-        }
-      );
-
-      if (res.ok) {
-        const data = await res.json();
-        const aiText =
-          data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
-        if (aiText) {
-          const fallback = buildKnowledgeFallback(message, lang);
-          return NextResponse.json({
-            reply: aiText,
-            links: fallback.links.slice(0, 2),
-            mode: "gemini",
-          });
-        }
-      }
-    }
-
-    const fallback = buildKnowledgeFallback(message, lang);
-    return NextResponse.json({
-      reply: fallback.reply,
-      links: fallback.links,
-      mode: "knowledge_base",
-    });
-  } catch {
-    return NextResponse.json(
-      { error: "Yordamchi bilan bog‘lanishda xatolik." },
-      { status: 500 }
-    );
-  }
 }

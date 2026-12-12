@@ -1,6 +1,6 @@
 "use client";
 
-import React, { createContext, useContext, useState } from "react";
+import React, { createContext, useContext, useState, useEffect } from "react";
 import { dictionaries, type Lang } from "@/lib/i18n";
 
 interface LanguageContextValue {
@@ -20,6 +20,15 @@ export function LanguageProvider({
   children: React.ReactNode;
 }) {
   const [lang, setLangState] = useState<Lang>(initialLang);
+
+  useEffect(() => {
+    const saved = document.cookie.split("; ").find((part) => part.startsWith("nachtigal_lang="))?.split("=")[1];
+    if (saved === "en" || saved === "uz") {
+      document.documentElement.lang = saved;
+      const frame = window.requestAnimationFrame(() => setLangState(saved));
+      return () => window.cancelAnimationFrame(frame);
+    }
+  }, []);
 
   const setLang = (next: Lang) => {
     setLangState(next);

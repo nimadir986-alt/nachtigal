@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import {
   ArrowLeft,
   CheckCircle2,
@@ -30,7 +29,6 @@ export function QaDetailView({
   isSample: boolean;
 }) {
   const { lang } = useLanguage();
-  const router = useRouter();
 
   const [answers, setAnswers] = useState<AnswerItem[]>(initialAnswers);
   const [resolved, setResolved] = useState(question.is_resolved);
@@ -82,7 +80,6 @@ export function QaDetailView({
 
       setAnswers((prev) => [...prev, created]);
       setAnswerBody("");
-      router.refresh();
     } catch (err) {
       setError(
         err instanceof Error
@@ -101,22 +98,23 @@ export function QaDetailView({
     const supabase = createClient();
     if (!supabase) return;
 
-    await supabase
+    const { error: acceptError } = await supabase
       .from("answers")
       .update({ is_accepted: true })
       .eq("id", answerId);
-    await supabase
+    if (acceptError) { setError(acceptError.message); return; }
+    const { error: resolveError } = await supabase
       .from("questions")
       .update({ is_resolved: true })
       .eq("id", question.id);
 
+    if (resolveError) { setError(resolveError.message); return; }
     setAnswers((prev) =>
       prev.map((a) =>
         a.id === answerId ? { ...a, is_accepted: true } : a
       )
     );
     setResolved(true);
-    router.refresh();
   };
 
   return (

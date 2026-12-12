@@ -6,5 +6,5 @@ export function createClient() {
   if (!config) {
     return null;
   }
-  return createBrowserClient(config.url, config.anonKey);
+  return createBrowserClient(config.url, config.anonKey, { auth: { detectSessionInUrl: false } });
 }

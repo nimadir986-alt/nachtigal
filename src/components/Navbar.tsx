@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, X, LogOut, UserCircle } from "lucide-react";
 import { useLanguage } from "./LanguageProvider";
@@ -16,7 +16,6 @@ interface NavUser {
 export function Navbar({ initialUser }: { initialUser: NavUser | null }) {
   const { lang, toggleLang, t } = useLanguage();
   const pathname = usePathname();
-  const router = useRouter();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [user, setUser] = useState<NavUser | null>(initialUser);
 
@@ -38,11 +37,10 @@ export function Navbar({ initialUser }: { initialUser: NavUser | null }) {
       } else {
         setUser(null);
       }
-      router.refresh();
     });
 
     return () => subscription.unsubscribe();
-  }, [router]);
+  }, []);
 
   const handleSignOut = async () => {
     const supabase = createClient();
@@ -51,7 +49,7 @@ export function Navbar({ initialUser }: { initialUser: NavUser | null }) {
     }
     setUser(null);
     setMobileOpen(false);
-    router.refresh();
+    window.location.assign("/savol-javob/");
   };
 
   const links = [
@@ -62,7 +60,7 @@ export function Navbar({ initialUser }: { initialUser: NavUser | null }) {
   ];
 
   const isActive = (href: string) =>
-    pathname === href || pathname.startsWith(`${href}/`);
+    pathname.replace(/\/$/, "") === href || pathname.startsWith(`${href}/`);
 
   return (
     <header className="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-stone-200/80">

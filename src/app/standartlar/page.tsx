@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description:
     "O‘zbekiston BHMS (1C), AQSH US GAAP (QuickBooks Online) va xalqaro IFRS standartlari o‘rtasidagi asosiy farqlar, FIFO/LIFO va debitorlik qarzlari tahlili.",
   alternates: {
-    canonical: "/standartlar",
+    canonical: "/standartlar/",
   },
 };
 

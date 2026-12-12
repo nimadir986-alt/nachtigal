@@ -111,8 +111,7 @@ export function QaListView({
       setBody("");
       setIsPrivate(false);
       setShowForm(false);
-      router.push(`/savol-javob/${created.id}`);
-      router.refresh();
+      router.push(`/savol-javob/savol/?id=${encodeURIComponent(created.id)}`);
     } catch (err) {
       setFormError(
         err instanceof Error
@@ -352,7 +351,7 @@ export function QaListView({
             filtered.map((q) => (
               <Link
                 key={q.id}
-                href={`/savol-javob/${q.id}`}
+                href={`/savol-javob/savol/?id=${encodeURIComponent(q.id)}`}
                 className="block rounded-2xl bg-white border border-stone-200 p-6 card-hover group"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs mb-2.5">
