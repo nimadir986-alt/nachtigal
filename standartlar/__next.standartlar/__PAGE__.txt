@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:"/_next/static/chunks/396l-wh_3j23r.js"
+4:"/_next/static/chunks/1zporyl0nqxyz.js"
+5:"/_next/static/chunks/0axl72cb9li37.js"
+6:"LanguageProvider"
+7:I[13865,["$2","$3","$4","$5"],"$6"]
+8:I[45678,["$2","$3","$4","$5"],"Navbar"]
+9:I[39756,["$2","$3","$4","$5"],"default"]
+a:I[37457,["$2","$3","$4","$5"],"default"]
+b:I[13642,["$2","$3","$4","$5"],"Footer"]
+c:I[63804,["$2","$3","$4","$5"],"AiAssistant"]
+14:"/_next/static/chunks/2lishg0b6p87f.js"
+15:I[88485,["$2","$3","$4","$5","$14"],"StandardsView"]
+16:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+17:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[97367,["$2","$3","$4","$5"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2","$3","$4","$5"],"$1c"]
+1e:I[27201,["$2","$3","$4","$5"],"IconMark"]
+:HL["/_next/static/chunks/177p8nl_ealm7.css","style"]
+e:X
+11:X
+11:C
+13:T420,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O‘zbekiston kompaniyasiga qachon IFRS kerak bo‘ladi?","acceptedAnswer":{"@type":"Answer","text":"Kompaniya xalqaro banklardan kredit olmoqchi bo‘lsa, xorijiy investor jalb qilsa yoki yirik soliq to‘lovchi sifatida qonun talab qilgan toifaga kirsa, BHMS hisobotlari IFRS (MHXS) ga transformatsiya qilinadi."}},{"@type":"Question","name":"AQSHda ochilgan LLC uchun O‘zbekistondan turib QuickBooks yuritish mumkinmi?","acceptedAnswer":{"@type":"Answer","text":"Ha. Bank ko‘chirmalari, faktoring (RTS, Apex, OTR) va fuel card kabinetlari onlayn ishlaydi. Nachtigal jamoasi har hafta QuickBooks Online bazasini to‘liq yuritib, yil yakunida AQSH CPA ga tayyor hisobot topshiradi."}},{"@type":"Question","name":"BHMS da LIFO usulidan foydalanish mumkinmi?","acceptedAnswer":{"@type":"Answer","text":"Yo‘q. O‘zbekiston Milliy standartlari (BHMS) hamda IFRS da LIFO taqiqlangan — faqat FIFO yoki o‘rtacha tortilgan qiymat (AVECO) qo‘llaniladi."}}]}12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$13"}}],["$","$L15",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/2lishg0b6p87f.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$e"}}]]
+f:[["children",{"s":"standartlar","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@10","v":"$11","s":"$e"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/177p8nl_ealm7.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/396l-wh_3j23r.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1zporyl0nqxyz.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0axl72cb9li37.js","async":true}]],["$","html",null,{"lang":"uz","className":"ssDV7q_variable SrayoG_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col selection:bg-burgundy selection:text-gold-light","children":["$","$L7",null,{"initialLang":"uz","children":[["$","$L8",null,{"initialUser":null}],["$","main",null,{"className":"flex-1","children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","$Lb",null,{}],["$","$Lc",null,{}]]}]}]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"BHMS, US GAAP va IFRS Standartlari Farqi | NACHTIGAL X.T Financial Group"}],["$","meta","1",{"name":"description","content":"O‘zbekiston BHMS (1C), AQSH US GAAP (QuickBooks Online) va xalqaro IFRS standartlari o‘rtasidagi asosiy farqlar, FIFO/LIFO va debitorlik qarzlari tahlili."}],["$","meta","2",{"name":"keywords","content":"buxgalteriya,buxgalteriya xizmatlari,buxgalteriya darslari,1C 8.3 buxgalteriya,BHMS,US GAAP,QuickBooks Online,US Trucking bookkeeping,IFRS transformatsiya,Nachtigal Financial Group"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://nachtigal.mooo.com/standartlar/"}],["$","meta","5",{"property":"og:title","content":"NACHTIGAL X.T | Buxgalteriya Xizmatlari, US GAAP & Academy"}],["$","meta","6",{"property":"og:description","content":"BHMS (1C), US GAAP (QuickBooks Online) va IFRS bo‘yicha professional buxgalteriya autsorsingi, darslar va ekspertlar bilan savol-javob."}],["$","meta","7",{"property":"og:url","content":"https://nachtigal.mooo.com/"}],["$","meta","8",{"property":"og:site_name","content":"NACHTIGAL X.T Financial Group"}],["$","meta","9",{"property":"og:locale","content":"uz_UZ"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"NACHTIGAL X.T | Buxgalteriya Xizmatlari, US GAAP & Academy"}],["$","meta","13",{"name":"twitter:description","content":"BHMS (1C), US GAAP (QuickBooks Online) va IFRS bo‘yicha professional buxgalteriya autsorsingi, darslar va ekspertlar bilan savol-javob."}],["$","link","14",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1e","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1f","v":null,"s":"$e"}},"u":"$@20","b":"r9kV-P1ghag5FKasPOwN_"}
+18:null
+e:300
+20:true
+e:C
+10:"$undefined"
+d:"$undefined"
+1f:"$undefined"
+19:"$undefined"

@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /auth/
+Disallow: /kirish
+
+Sitemap: https://nachtigal.mooo.com/sitemap.xml
