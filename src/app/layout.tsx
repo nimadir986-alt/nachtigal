@@ -45,7 +45,6 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: SITE_URL,
     siteName: "NACHTIGAL X.T Financial Group",
     title: "NACHTIGAL X.T | Buxgalteriya Xizmatlari, US GAAP & Academy",
     description:

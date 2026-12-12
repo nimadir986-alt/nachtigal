@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageOpenGraph } from "@/lib/site";
 import { StandardsView } from "@/components/StandardsView";
 import { STANDARDS_FAQ } from "@/data/standards";
 
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/standartlar/",
   },
+  openGraph: pageOpenGraph("/standartlar/", "BHMS, US GAAP va IFRS Standartlari Farqi", "O‘zbekiston BHMS (1C), AQSH US GAAP (QuickBooks Online) va xalqaro IFRS standartlari o‘rtasidagi asosiy farqlar, FIFO/LIFO va debitorlik qarzlari tahlili."),
 };
 
 export default function StandardsPage() {

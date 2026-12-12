@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { HomeView } from "@/components/HomeView";
-import { SITE_URL, INSTAGRAM_URL } from "@/lib/site";
+import { SITE_URL, INSTAGRAM_URL, pageOpenGraph } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Buxgalteriya xizmatlari, 1C, US GAAP & Darslar | NACHTIGAL X.T",
@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  openGraph: pageOpenGraph("/", "Buxgalteriya xizmatlari, 1C, US GAAP & Darslar | NACHTIGAL X.T", "O‘zbekiston (BHMS/1C 8.3) va AQSH logistika (US GAAP/QuickBooks Online) kompaniyalari uchun professional buxgalteriya xizmatlari, darslar va savol-javob platformasi."),
 };
 
 export default function HomePage() {

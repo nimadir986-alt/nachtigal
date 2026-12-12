@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LESSONS } from "@/data/lessons";
 import { LessonDetailView } from "@/components/LessonDetailView";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, pageOpenGraph } from "@/lib/site";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -26,12 +26,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: {
       canonical: `/darslar/${lesson.slug}/`,
     },
-    openGraph: {
-      type: "article",
-      title: lesson.title.uz,
-      description: lesson.summary.uz,
-      url: `${SITE_URL}/darslar/${lesson.slug}`,
-    },
+    openGraph: pageOpenGraph(
+      `/darslar/${lesson.slug}/`,
+      lesson.title.uz,
+      lesson.summary.uz,
+      "article",
+    ),
   };
 }
 
